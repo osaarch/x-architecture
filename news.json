@@ -1,6 +1,22 @@
 {
- "updated": "2027-01-01T19:50:30Z",
+ "updated": "2027-01-02T06:08:09Z",
  "items": [
+  {
+   "t": "Planalto House / Grupo CRBN",
+   "x": "Casa Planalto was born from a contradiction: a lot whose front faces south, but whose best light, views, and privacy lie toward the back. The project is built around this initial tension, turning an…",
+   "s": "ArchDaily",
+   "u": "https://www.archdaily.com/1191146/planalto-house-grupo-crbn",
+   "i": "https://images.adsttc.com/media/images/6b35/a947/3184/a500/0113/f35d/large_jpg/BS-Casa_Pinguinos_II-CRBN-140.jpg?1798678993",
+   "d": "2027-01-01T19:00:00Z"
+  },
+  {
+   "t": "Sōko Restaurant / CAAM Arquitectos",
+   "x": "Located in Querétaro, Sōko is a Japanese-teppanyaki restaurant that blends traditional Eastern cuisine with contemporary design. The architectural project seamlessly adapts to the essence of the…",
+   "s": "ArchDaily",
+   "u": "https://www.archdaily.com/1028934/soko-restaurant-caam-arquitectos",
+   "i": "https://images.adsttc.com/media/images/67f6/896d/080a/9a01/8669/499f/large_jpg/soko-caam-arquitectos_1.jpg?1744210328",
+   "d": "2027-01-01T15:00:00Z"
+  },
   {
    "t": "House of Verdizela / Estúdio AMATAM",
    "x": "Near Aroeira, where the Atlantic breeze tempers the pine forest and low density preserves quietness, this dwelling arises from the clients’ desire for a private, simple, and refined atmosphere — a…",
@@ -50,19 +66,19 @@
    "d": "2027-01-01T06:30:00Z"
   },
   {
-   "t": "Nuovo Cam.Polo / INOUTarchitettura",
-   "x": "In Campolo , a hamlet of Grizzana Morandi in the Bolognese Apennines, the restoration of a former dance hall turns a disused building into a new social and tourism hub. The project is part of the…",
-   "s": "ArchDaily",
-   "u": "https://www.archdaily.com/1190509/nuovo-caolo-inoutarchitettura",
-   "i": "https://images.adsttc.com/media/images/6b24/0ef9/3da7/2700/0111/142a/large_jpg/SIMONE_BOSSI___2026_-105.jpg?1797525321",
-   "d": "2027-01-01T06:00:00Z"
-  },
-  {
    "t": "Happy new year from Dezeen!",
    "x": "Happy new year from Dezeen! We'll be back tomorrow, but in the meantime, you can dig into our review of the best architecture, design and interiors of 2026. The post Happy new year from Dezeen!…",
    "s": "Dezeen",
    "u": "https://www.dezeen.com/2027/01/01/happy-new-year-2027/",
    "i": "https://static-2026.dezeen.com/uploads/2026/12/sq-lore-supreme-christopher-benton-cutwork-miami-2026_dezeen_2364_col_5-1024x1024.jpg",
+   "d": "2027-01-01T06:00:00Z"
+  },
+  {
+   "t": "Nuovo Cam.Polo / INOUTarchitettura",
+   "x": "In Campolo , a hamlet of Grizzana Morandi in the Bolognese Apennines, the restoration of a former dance hall turns a disused building into a new social and tourism hub. The project is part of the…",
+   "s": "ArchDaily",
+   "u": "https://www.archdaily.com/1190509/nuovo-caolo-inoutarchitettura",
+   "i": "https://images.adsttc.com/media/images/6b24/0ef9/3da7/2700/0111/142a/large_jpg/SIMONE_BOSSI___2026_-105.jpg?1797525321",
    "d": "2027-01-01T06:00:00Z"
   },
   {
@@ -304,22 +320,6 @@
    "u": "https://www.dezeen.com/2026/12/30/fishermans-lodge-will-gamble-pub-thames-refurbishment/",
    "i": "https://static-2026.dezeen.com/uploads/2026/12/fishermans-lodge-will-gamble-architects-residential-river-thames-sq_dezeen_2364_col_0-1024x1024.jpg",
    "d": "2026-12-30T08:00:00Z"
-  },
-  {
-   "t": "Building in the Countryside: Four Approaches to Rural Architecture in 2026",
-   "x": "In rural China , where younger generations are exploring alternative ways of living and working, a former factory is expanded to accommodate coffee production and collective activities. Elsewhere in…",
-   "s": "ArchDaily",
-   "u": "https://www.archdaily.com/1190605/building-in-the-countryside-four-approaches-to-rural-architecture-in-2026",
-   "i": "https://images.adsttc.com/media/images/6b26/c922/5068/a601/8992/d862/large_jpg/rural-trends-in-hospitality-and-shared-spaces-in-2026_1.jpg?1797703978",
-   "d": "2026-12-30T07:30:00Z"
-  },
-  {
-   "t": "brick and glass-block screen revive former seoul mill turned into design headquarters by studio heech",
-   "x": "mill 765 preserves the ordinary neighborhood mill’s textures and proportions while introducing a translucent glass-block perimeter to diffuse daylight and soften the street boundary. The post brick…",
-   "s": "Designboom",
-   "u": "https://www.designboom.com/architecture/brick-glass-block-screen-former-seoul-mill-765-design-headquarters-studio-heech/",
-   "i": "https://www.designboom.com/wp-content/uploads/2026/12/brick-glass-block-screen-seoul-mill-765-design-headquarters-studio-heech-designboom-700-500x400-22b08q85r144.jpg",
-   "d": "2026-12-30T07:25:58Z"
   }
  ]
 }
